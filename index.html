@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff0f5" />
+  <title>For Bidusmita 💗</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+    :root { --pink:#ff6f9f; --deep:#b83268; --ink:#563348; --cream:#fff8fb; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0; min-height:100vh; overflow-x:hidden; color:var(--ink);
+      font-family:'DM Sans',sans-serif;
+      background:radial-gradient(circle at 15% 10%,#ffe0eb 0,transparent 32%),
+                 radial-gradient(circle at 90% 80%,#ffe8c9 0,transparent 28%),
+                 linear-gradient(135deg,#fff8fb,#fff0f5 55%,#fff9f1);
+    }
+    button { font:inherit; }
+    .sparkles,.hearts { position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:0; }
+    .float { position:absolute; bottom:-50px; opacity:0; animation:rise var(--duration) linear infinite; animation-delay:var(--delay); }
+    @keyframes rise { 0%{transform:translateY(0) rotate(0);opacity:0} 12%{opacity:.8} 100%{transform:translateY(-115vh) rotate(35deg);opacity:0} }
+    .wrap { position:relative; z-index:1; width:min(940px,92%); margin:auto; padding:28px 0 60px; }
+    header { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+    .brand { font-weight:700; letter-spacing:.04em; color:var(--deep); }
+    .pill { border:1px solid #f4c4d5; border-radius:99px; padding:8px 13px; background:#ffffffa8; font-size:.8rem; }
+    .hero { min-height:78vh; display:grid; place-items:center; text-align:center; padding:48px 0 34px; }
+    .hero-card { width:min(700px,100%); padding:clamp(28px,6vw,58px); border:1px solid #fff; border-radius:32px; background:#ffffffb8; box-shadow:0 22px 70px #b8326818; backdrop-filter:blur(12px); }
+    .eyebrow { color:var(--deep); text-transform:uppercase; letter-spacing:.22em; font-size:.72rem; font-weight:700; }
+    h1,h2 { font-family:'Playfair Display',serif; }
+    h1 { font-size:clamp(3rem,9vw,6.3rem); line-height:.98; margin:18px 0 14px; color:#9f285a; }
+    .subtitle { font-size:clamp(1rem,2.5vw,1.2rem); line-height:1.7; max-width:520px; margin:0 auto 28px; color:#79566a; }
+    .button { border:0; border-radius:999px; padding:14px 23px; cursor:pointer; font-weight:700; transition:transform .2s,box-shadow .2s; }
+    .button:hover { transform:translateY(-3px); box-shadow:0 10px 24px #b8326830; }
+    .primary { color:white; background:linear-gradient(135deg,#ff78a5,#d94e86); box-shadow:0 8px 22px #d94e8633; }
+    .secondary { color:var(--deep); background:#fff; border:1px solid #f2c3d4; }
+    .gift { font-size:4rem; display:inline-block; animation:bob 2.2s ease-in-out infinite; filter:drop-shadow(0 10px 8px #b8326820); }
+    @keyframes bob { 50%{transform:translateY(-10px) rotate(5deg)} }
+    section { margin:24px 0; }
+    .panel { background:#ffffffbd; border:1px solid #fff; border-radius:28px; padding:clamp(24px,5vw,42px); box-shadow:0 15px 45px #b8326810; text-align:center; }
+    h2 { font-size:clamp(2rem,5vw,3rem); color:#9f285a; margin:0 0 14px; }
+    .letter { max-width:650px; margin:auto; font-size:1.08rem; line-height:1.9; color:#745367; }
+    .letter strong { color:#a52c60; }
+    .reasons { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:24px; }
+    .reason { background:#fff7fa; border:1px solid #f8dce6; border-radius:20px; padding:20px 14px; }
+    .reason span { display:block; font-size:1.8rem; margin-bottom:8px; }
+    .reason p { margin:0; font-size:.94rem; line-height:1.5; }
+    .surprise-box { min-height:160px; display:grid; place-items:center; margin:22px auto 0; max-width:570px; padding:22px; border-radius:22px; background:linear-gradient(135deg,#fff0f5,#fff9ed); border:1px dashed #eaa5bf; }
+    #surpriseMessage { display:none; font-family:'Playfair Display',serif; font-size:clamp(1.3rem,4vw,2rem); line-height:1.5; color:#a52c60; }
+    #surpriseMessage.show { display:block; animation:pop .6s ease both; }
+    @keyframes pop { from{opacity:0;transform:scale(.8)} to{opacity:1;transform:scale(1)} }
+    footer { text-align:center; padding:32px 0 8px; color:#9c7589; font-size:.9rem; }
+    .small { font-size:.85rem; color:#9a7186; margin-top:16px; }
+    .music-control { margin:22px auto 0; padding:14px; max-width:440px; border-radius:18px; background:#fff7fa; border:1px solid #f8dce6; }
+    #musicStatus { display:block; font-size:.9rem; color:#9f285a; font-weight:600; margin-bottom:10px; }
+    .confetti { position:fixed; width:9px; height:13px; top:-20px; z-index:5; pointer-events:none; animation:confettiFall 3.2s linear forwards; }
+    @keyframes confettiFall { to{transform:translate(var(--drift),110vh) rotate(720deg);opacity:.8} }
+    @media(max-width:650px){ .reasons{grid-template-columns:1fr} .hero{min-height:70vh} header{align-items:flex-start} }
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+  <div class="wrap">
+    <header>
+      <div class="brand">A LITTLE SURPRISE 💗</div>
+      <div class="pill">Made with love, just for you</div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <div class="gift" aria-hidden="true">🎁</div>
+          <div class="eyebrow">A message for someone special</div>
+          <h1>Hi, Bidusmita!</h1>
+          <p class="subtitle">I made a tiny corner of the internet just for you. There’s a little surprise waiting inside…</p>
+          <button class="button primary" id="openGift">Open your surprise ✨</button>
+          <div class="music-control">
+            <span id="musicStatus">🎵 Song: Tu Hai To Mujhe Phir Aur Kya Chahiye</span>
+            <button class="button secondary" id="musicToggle" type="button">Play song ▶</button>
+            <p class="small">Tap Play to listen. Your browser may ask you to allow playback.</p>
+          </div>
+          <p class="small">P.S. You are loved more than you know.</p>
+        </div>
+      </section>
+
+      <section class="panel" id="letter">
+        <div class="eyebrow">From your sibling, with love</div>
+        <h2>A little something from my heart</h2>
+        <p class="letter">
+          <strong>I'm sorry, Didi. You mean the world to me. ❤️</strong><br><br>
+          I may not always say the right thing, and sometimes I make mistakes.
+          But please know that I never want a silly argument to come between us.
+          You are my sister, my forever teammate, and someone I’m lucky to have in my life.
+          I hope we can smile, laugh, and make more beautiful memories together.
+        </p>
+        <div class="reasons">
+          <div class="reason"><span>🌷</span><p>Your kindness makes ordinary days brighter.</p></div>
+          <div class="reason"><span>😂</span><p>Your laughter makes every moment better.</p></div>
+          <div class="reason"><span>💖</span><p>Having you as my sister is a gift.</p></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="eyebrow">One last little surprise</div>
+        <h2>Will you open this?</h2>
+        <p class="subtitle">There’s one more message hidden just for you.</p>
+        <button class="button secondary" id="reveal">Reveal my secret message 💌</button>
+        <div class="surprise-box">
+          <div id="surpriseMessage" aria-live="polite">
+            No matter what, you’ll always be my favourite Didi. 🥹<br>
+            Can we start again with a smile? ❤️
+          </div>
+          <div id="placeholder">✨ Your surprise is waiting here ✨</div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      Made especially for Bidusmita <span aria-hidden="true">💗</span><br>
+      <span class="small">A little apology, wrapped in a lot of love.</span>
+    </footer>
+  </div>
+
+  <script>
+    const hearts = document.getElementById('hearts');
+    const symbols = ['💗','💕','✨','🌸','💖'];
+    for (let i = 0; i < 22; i++) {
+      const item = document.createElement('span');
+      item.className = 'float';
+      item.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+      item.style.left = Math.random() * 100 + '%';
+      item.style.fontSize = (14 + Math.random() * 18) + 'px';
+      item.style.setProperty('--duration', (9 + Math.random() * 12) + 's');
+      item.style.setProperty('--delay', (-Math.random() * 18) + 's');
+      hearts.appendChild(item);
+    }
+
+    function celebrate() {
+      const colors = ['#ff78a5','#ffd166','#b8e0d2','#cdb4db','#f4a261'];
+      for (let i = 0; i < 90; i++) {
+        const piece = document.createElement('i');
+        piece.className = 'confetti';
+        piece.style.left = Math.random() * 100 + 'vw';
+        piece.style.background = colors[Math.floor(Math.random() * colors.length)];
+        piece.style.setProperty('--drift', (Math.random() * 220 - 110) + 'px');
+        piece.style.animationDelay = (Math.random() * .7) + 's';
+        document.body.appendChild(piece);
+        setTimeout(() => piece.remove(), 4200);
+      }
+    }
+
+    // YouTube playback is started only after a visitor taps the music button,
+    // because browsers generally block sound autoplay.
+    const musicToggle = document.getElementById('musicToggle');
+    let musicFrame = null;
+    musicToggle.addEventListener('click', () => {
+      if (!musicFrame) {
+        musicFrame = document.createElement('iframe');
+        musicFrame.title = 'Play Tu Hai To Mujhe Phir Aur Kya Chahiye';
+        musicFrame.width = '1';
+        musicFrame.height = '1';
+        musicFrame.style.position = 'absolute';
+        musicFrame.style.left = '-9999px';
+        musicFrame.allow = 'autoplay; encrypted-media';
+        musicFrame.src = 'https://www.youtube-nocookie.com/embed?listType=search&list=' +
+          encodeURIComponent('Tu Hai To Mujhe Phir Aur Kya Chahiye official song');
+        document.body.appendChild(musicFrame);
+        musicToggle.textContent = 'Song opened 🎶';
+        document.getElementById('musicStatus').textContent = '🎵 Song player opened in the background';
+      } else {
+        musicFrame.remove();
+        musicFrame = null;
+        musicToggle.textContent = 'Play song ▶';
+        document.getElementById('musicStatus').textContent = '🎵 Song: Tu Hai To Mujhe Phir Aur Kya Chahiye';
+      }
+    });
+
+    document.getElementById('openGift').addEventListener('click', () => {
+      document.getElementById('letter').scrollIntoView({ behavior: 'smooth' });
+      celebrate();
+    });
+    document.getElementById('reveal').addEventListener('click', () => {
+      document.getElementById('surpriseMessage').classList.add('show');
+      document.getElementById('placeholder').style.display = 'none';
+      document.getElementById('reveal').textContent = 'Surprise opened! 💖';
+      celebrate();
+    });
+  </script>
+</body>
+</html>
